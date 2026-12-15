@@ -7,7 +7,7 @@ sidebar_position: 2
 ## Download from Fab
 
 
-1. Go to the [Fab Marketplace](https://www.fab.com/de/sellers/Deblx)
+1. Go to the [Fab Marketplace](https://www.fab.com/sellers/Deblx)
 2. Find **Asset Size Analyzer**
 3. Click **Add to Cart**
 4. Complete checkout

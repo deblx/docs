@@ -35,4 +35,4 @@ This plugin is actively maintained by Deblx. We provide bug fixes, Unreal Engine
 
 ## Fab Marketplace
 
-[View on Fab →](https://www.fab.com/de/sellers/Deblx)
+[View on Fab →](https://www.fab.com/sellers/Deblx)

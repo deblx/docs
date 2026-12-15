@@ -11,6 +11,6 @@ Find installation instructions, feature guides, usage examples, troubleshooting 
 
 **[Explore the documentation →](https://docs.deblx.com/)**
 
-Need assistance or want to share feedback? Visit the [Deblx Support Center](https://deblx.com/help).
+Need assistance or want to share feedback? Visit the [Deblx Support Center](https://deblx.com/help/).
 
 Documentation improvements are welcome via GitHub. You can select **Edit this page on GitHub** on any documentation page to suggest a correction.

@@ -5,7 +5,7 @@ description: Check Unreal Engine versions and supported plugin environments.
 
 # Compatibility
 
-Plugin compatibility depends on the product version and the Unreal Engine release. The [Fab Marketplace](https://www.fab.com/de/sellers/Deblx) listing is the source for currently supported versions.
+Plugin compatibility depends on the product version and the Unreal Engine release. The [Fab Marketplace](https://www.fab.com/sellers/Deblx) listing is the source for currently supported versions.
 
 ## Unreal Engine Versions
 

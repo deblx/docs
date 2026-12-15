@@ -6,7 +6,7 @@ sidebar_position: 2
 
 ## Download from Fab
 
-1. Purchase Quick Notes from the [Fab Marketplace](https://www.fab.com/de/sellers/Deblx)
+1. Purchase Quick Notes from the [Fab Marketplace](https://www.fab.com/sellers/Deblx)
 2. The plugin will be added to your Fab library
 
 ## Install in Unreal Engine

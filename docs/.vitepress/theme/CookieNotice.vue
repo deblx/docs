@@ -28,7 +28,7 @@ function dismiss() {
       <p>
         We use only technically necessary cookies and local storage for essential site
         functionality and security. No analytics or advertising cookies.
-        <a href="https://deblx.com/privacy-policy" target="_blank" rel="noopener noreferrer">Privacy Policy</a>
+        <a href="https://deblx.com/privacy-policy/" target="_blank" rel="noopener noreferrer">Privacy Policy</a>
       </p>
     </div>
     <button class="deblx-privacy-notice__dismiss" type="button" @click="dismiss">

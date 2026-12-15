@@ -5,13 +5,13 @@ description: Hosting, essential site functionality and privacy information for D
 
 # Privacy
 
-Deblx Documentation is a static website for Unreal Engine plugin guides. Our main privacy policy is available at **[deblx.com/privacy-policy](https://deblx.com/privacy-policy)**.
+Deblx Documentation is a static website for Unreal Engine plugin guides. Our main privacy policy is available at **[deblx.com/privacy-policy](https://deblx.com/privacy-policy/)**.
 
 ## Hosting – GitHub Pages
 
 The documentation is built with VitePress and published on **GitHub Pages**, a hosting service provided by GitHub, Inc. Accessing the website involves communication with the hosting infrastructure, including the processing of technical connection information such as IP addresses.
 
-See the [Deblx Privacy Policy](https://deblx.com/privacy-policy) for general information and contact details.
+See the [Deblx Privacy Policy](https://deblx.com/privacy-policy/) for general information and contact details.
 
 ## Cloudflare
 
@@ -19,7 +19,7 @@ Cloudflare manages the DNS for `docs.deblx.com`. When the DNS record is set to *
 
 Depending on the enabled protection features, Cloudflare may use necessary security cookies such as `__cf_bm` (bot protection) or `cf_clearance` (security challenges). These cookies are **not necessarily set on every visit**. Their use depends on the actual domain, proxy configuration and activated protection rules.
 
-For details, see [Cloudflare's cookie documentation](https://developers.cloudflare.com/fundamentals/reference/policies-compliances/cloudflare-cookies/) and the [Deblx Privacy Policy](https://deblx.com/privacy-policy).
+For details, see [Cloudflare's cookie documentation](https://developers.cloudflare.com/fundamentals/reference/policies-compliances/cloudflare-cookies/) and the [Deblx Privacy Policy](https://deblx.com/privacy-policy/).
 
 ## Search and Appearance Preferences
 
@@ -37,5 +37,5 @@ Links to the Deblx website, Changelog, Help Center, Fab, GitHub and Discord poin
 
 ## Privacy Policy and Contact
 
-- [Full Deblx Privacy Policy](https://deblx.com/privacy-policy)
-- [Deblx Support](https://deblx.com/help)
+- [Full Deblx Privacy Policy](https://deblx.com/privacy-policy/)
+- [Deblx Support](https://deblx.com/help/)

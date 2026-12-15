@@ -70,4 +70,4 @@ Every note includes:
 
 ## Get It Now
 
-Available on [Fab Marketplace](https://www.fab.com/de/sellers/Deblx)
+Available on [Fab Marketplace](https://www.fab.com/sellers/Deblx)
