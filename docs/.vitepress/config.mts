@@ -1,4 +1,5 @@
 import { defineConfig } from 'vitepress'
+import { home, catalog, plugins } from './plugins'
 
 const github = 'https://github.com/deblx/docs'
 const changelog = 'https://changelog.deblx.com'
@@ -39,6 +40,7 @@ const product = (title: string, slug: string) => ({
 
 export default defineConfig({
   title: 'Deblx Documentation',
+  titleTemplate: ':title | deblx',
   description: 'Guides and technical documentation for Deblx Unreal Engine plugins.',
   lang: 'en-US',
   base: siteBase,
@@ -54,18 +56,52 @@ export default defineConfig({
     ['meta', { property: 'og:type', content: 'website' }],
     ['meta', { property: 'og:site_name', content: 'Deblx Documentation' }]
   ],
+  transformPageData(page) {
+    const [slug, file] = page.relativePath.split('/')
+    const plugin = plugins[slug]
+    if (plugin) {
+      page.titleTemplate = ':title | ' + plugin.name + ' | deblx'
+      if (file === 'index.md') page.title = 'Overview'
+    }
+  },
   transformHead: ({ pageData }) => {
     if (isPreview) return []
+    if (pageData.relativePath === '404.md') {
+      return [['meta', { name: 'robots', content: 'noindex, follow' }]]
+    }
     const path = pageData.relativePath.replace(/(^|\/)index\.md$/, '$1').replace(/\.md$/, '')
-    const url = siteUrl + path
-    return [['link', { rel: 'canonical', href: url }], ['meta', { property: 'og:url', content: url }]]
+    const url = new URL(path, siteUrl).href
+    const slug = path.split('/')[0]
+    const plugin = plugins[slug]
+    const crumbs = [{ name: 'deblx.com', item: home }]
+    if (plugin) {
+      crumbs.push({ name: 'Plugins', item: catalog })
+      crumbs.push({ name: plugin.name, item: new URL(slug + '/', siteUrl).href })
+    } else {
+      crumbs.push({ name: 'Deblx Documentation', item: siteUrl })
+    }
+    if (crumbs[crumbs.length - 1].item !== url) {
+      crumbs.push({ name: pageData.title, item: url })
+    }
+    const breadcrumbs = {
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: crumbs.map((crumb, i) => ({
+        '@type': 'ListItem', position: i + 1, ...crumb
+      }))
+    }
+    return [
+      ['link', { rel: 'canonical', href: url }],
+      ['meta', { property: 'og:url', content: url }],
+      ['script', { type: 'application/ld+json' }, JSON.stringify(breadcrumbs).replaceAll('<', '\\u003c')]
+    ]
   },
   themeConfig: {
     logo: '/deblx-logo.png',
     siteTitle: 'Deblx Docs',
     nav: [
       {
-        text: 'Plugins',
+        text: 'Plugin Docs',
         items: [
           { text: 'Loading Screen Pro', link: '/loading-screen-pro/' },
           { text: 'Quick Notes / ToDo', link: '/quick-notes/' },
@@ -73,7 +109,8 @@ export default defineConfig({
           { text: 'Asset Size Analyzer', link: '/asset-size-analyzer/' }
         ]
       },
-      { text: 'Website', link: 'https://deblx.com' },
+      { text: 'Plugins', link: catalog },
+      { text: 'deblx.com', link: home },
       { text: 'Changelog', link: changelog },
       { text: 'Support', link: 'https://deblx.com/help' }
     ],

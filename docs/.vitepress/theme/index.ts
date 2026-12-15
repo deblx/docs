@@ -1,3 +1,4 @@
+import ProductLink from './ProductLink.vue'
 import { h } from 'vue'
 import DefaultTheme from 'vitepress/theme'
 import Breadcrumbs from './Breadcrumbs.vue'
@@ -9,7 +10,7 @@ export default {
   extends: DefaultTheme,
   Layout() {
     return h(DefaultTheme.Layout, null, {
-      'doc-before': () => h(Breadcrumbs),
+      'doc-before': () => [h(Breadcrumbs), h(ProductLink)],
       'doc-after': () => h(DocsFooter),
       'layout-bottom': () => h(CookieNotice)
     })
