@@ -40,7 +40,7 @@ Inspect asset disk size and estimated runtime memory usage, filter results and e
 ## How to Begin
 
 1. [Choose the right plugin](/getting-started) for your task.
-2. Check [engine compatibility](/compatibility) and install the tool through [Fab](https://www.fab.com/de/sellers/Deblx).
+2. Check [engine compatibility](/compatibility) and install the tool through [Fab](https://www.fab.com/sellers/Deblx).
 3. Follow the corresponding installation and usage guides.
 4. Check the troubleshooting or FAQ section if something is unclear.
 

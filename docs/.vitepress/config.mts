@@ -112,7 +112,7 @@ export default defineConfig({
       { text: 'Plugins', link: catalog },
       { text: 'deblx.com', link: home },
       { text: 'Changelog', link: changelog },
-      { text: 'Support', link: 'https://deblx.com/help' }
+      { text: 'Support', link: 'https://deblx.com/help/' }
     ],
     sidebar: [
       {
@@ -141,7 +141,8 @@ export default defineConfig({
           { text: 'Support & Feedback', link: '/support' },
           { text: 'Privacy', link: '/privacy' },
           { text: 'Contributing', link: '/contributing' },
-          { text: 'Support Portal', link: 'https://deblx.com/help' },
+          { text: 'Support Portal', link: 'https://deblx.com/help/' },
+          { text: 'Developer Discord', link: 'https://discord-dev.deblx.com' },
           { text: 'Changelog', link: changelog }
         ]
       }

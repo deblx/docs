@@ -78,4 +78,4 @@ Asset Size Analyzer is an editor tool that provides comprehensive insights into 
 
 ## Get It Now
 
-From [Fab Marketplace](https://www.fab.com/de/sellers/Deblx)
+From [Fab Marketplace](https://www.fab.com/sellers/Deblx)

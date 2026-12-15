@@ -48,4 +48,4 @@ Over time, Unreal projects accumulate duplicate assets - copied textures, materi
 
 ## Get It Now
 
-Available on [Fab Marketplace](https://www.fab.com/de/sellers/Deblx)
+Available on [Fab Marketplace](https://www.fab.com/sellers/Deblx)

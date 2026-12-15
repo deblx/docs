@@ -44,11 +44,11 @@ Dependabot checks npm daily and GitHub Actions weekly, including major upgrades.
 
 ## Security and privacy
 
-The published site is static. No analytics or advertising scripts are configured by the documentation. GitHub Pages and optionally Cloudflare serve requests. See [Deblx Privacy Policy](https://deblx.com/privacy-policy). Recheck cookies after turning on Cloudflare proxy.
+The published site is static. No analytics or advertising scripts are configured by the documentation. GitHub Pages and optionally Cloudflare serve requests. See [Deblx Privacy Policy](https://deblx.com/privacy-policy/). Recheck cookies after turning on Cloudflare proxy.
 
 ## Informational privacy notice
 
-The website displays a lightweight, English informational banner about strictly necessary cookies and local storage. It is not a tracking-consent manager. A dismissed banner is remembered in localStorage; the page includes no analytics or advertising scripts. The full privacy policy is at https://deblx.com/privacy-policy.
+The website displays a lightweight, English informational banner about strictly necessary cookies and local storage. It is not a tracking-consent manager. A dismissed banner is remembered in localStorage; the page includes no analytics or advertising scripts. The full privacy policy is at https://deblx.com/privacy-policy/.
 
 ## Dependabot verification and fallback
 
