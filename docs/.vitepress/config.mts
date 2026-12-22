@@ -40,7 +40,7 @@ const product = (title: string, slug: string) => ({
 
 export default defineConfig({
   title: 'Deblx Documentation',
-  titleTemplate: ':title | deblx',
+  titleTemplate: ':title | Deblx',
   description: 'Guides and technical documentation for Deblx Unreal Engine plugins.',
   lang: 'en-US',
   base: siteBase,
@@ -60,7 +60,7 @@ export default defineConfig({
     const [slug, file] = page.relativePath.split('/')
     const plugin = plugins[slug]
     if (plugin) {
-      page.titleTemplate = ':title | ' + plugin.name + ' | deblx'
+      page.titleTemplate = ':title | ' + plugin.name + ' | Deblx'
       if (file === 'index.md') page.title = 'Overview'
     }
   },
