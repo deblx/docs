@@ -1,5 +1,6 @@
 ---
 title: Deblx Documentation
+titleTemplate: false
 description: Setup guides and product documentation for Deblx Unreal Engine plugins.
 ---
 

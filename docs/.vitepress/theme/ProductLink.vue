@@ -5,7 +5,7 @@ import { plugins } from '../plugins'
 
 const { page } = useData()
 const plugin = computed(() => {
-  const match = /^([^/]+)\/index\.md$/.exec(page.value.relativePath)
+  const match = /^([^/]+)\//.exec(page.value.relativePath)
   return match && plugins[match[1]]
 })
 </script>
@@ -13,6 +13,8 @@ const plugin = computed(() => {
 <template>
   <p v-if="plugin" class="product-link">
     Product page: <a :href="plugin.url">{{ plugin.name }} – Unreal Engine Plugin</a>
+    <span class="product-link-sep" aria-hidden="true">·</span>
+    <a class="product-link-fab" :href="plugin.fab" target="_blank" rel="noopener noreferrer">Get it on Fab<span class="visually-hidden"> (opens in new tab)</span> ↗</a>
   </p>
 </template>
 
@@ -29,5 +31,20 @@ const plugin = computed(() => {
   font-weight: 600;
   text-decoration: underline;
   text-underline-offset: 3px;
+}
+.product-link-fab {
+  white-space: nowrap;
+}
+.product-link-sep {
+  margin: 0 0.5rem;
+  color: var(--vp-c-text-3);
+}
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
 }
 </style>
